@@ -7,7 +7,7 @@ The `format_query` method normally concatenates the request parameters into a `u
 
 class JSONClient extends RestClient {
     
-    public function format_query($parameters){
+    public function format_query($parameters, $primary=NULL, $secondary=NULL){
         return json_encode($parameters);
     }
 }
